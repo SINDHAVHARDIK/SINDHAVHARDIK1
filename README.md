@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name]! 👋
+# Hi there, I'm [HARDIK]! 👋
 ### 🚀 Full-Stack Web Developer & Tech Enthusiast
 
 A passionate website developer dedicated to building visually stunning, highly responsive, and user-centric web applications. I love turning complex problems into elegant, efficient digital solutions.
